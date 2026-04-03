@@ -1,0 +1,25 @@
+# Model file yang besar — upload manual atau gunakan Git LFS
+animal_classifier_best.pth
+
+# Folder dataset (tidak perlu diupload)
+animal-faces/
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
